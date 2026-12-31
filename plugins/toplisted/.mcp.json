@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "toplisted": { "type": "http", "url": "https://toplisted.asia/mcp" }
+  }
+}

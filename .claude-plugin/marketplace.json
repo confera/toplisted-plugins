@@ -1,0 +1,12 @@
+{
+  "name": "toplisted",
+  "description": "Search rental listings in Malaysia and Bali from many listing sites and get typical rents by area and type.",
+  "owner": { "name": "Confera, LLC", "email": "hello@toplisted.asia" },
+  "plugins": [
+    {
+      "name": "toplisted",
+      "source": "./plugins/toplisted",
+      "description": "Search rental listings in Malaysia and Bali from many listing sites and get typical rents by area and type."
+    }
+  ]
+}

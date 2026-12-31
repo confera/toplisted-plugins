@@ -1,0 +1,16 @@
+{
+  "name": "toplisted",
+  "displayName": "toplisted.asia rentals",
+  "version": "1.0.1",
+  "description": "Search rental listings in Malaysia and Bali from many listing sites and get typical rents by area and type.",
+  "author": { "name": "Confera, LLC", "email": "hello@toplisted.asia", "url": "https://toplisted.asia" },
+  "homepage": "https://toplisted.asia",
+  "repository": "https://github.com/confera/toplisted-plugins",
+  "license": "MIT",
+  "keywords": ["rentals", "malaysia", "bali", "rent", "housing", "real estate"],
+  "icon": "./assets/icon.png",
+  "documentationUrl": "https://toplisted.asia/support",
+  "supportUrl": "https://toplisted.asia/support",
+  "privacyPolicyUrl": "https://toplisted.asia/privacy",
+  "termsOfServiceUrl": "https://toplisted.asia/terms"
+}
